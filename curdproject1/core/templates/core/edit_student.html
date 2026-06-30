@@ -1,0 +1,36 @@
+{% extends 'core/base.html' %}
+{% block title %}EDIT STUDENT{% endblock title %}
+
+{% block main_content %}
+<section class="container">
+    <div class="row justify-content-center align-items-center" style="height: 20vh;">
+        <div class="col-auto text-center">
+            <h1 style="color: white; font-size: 20px; font-weight: 700; letter-spacing: 5px;">EDIT STUDENT</h1>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <div class="row justify-content-center">
+        <div class="col-6">
+            <form method="POST">
+                {% csrf_token %}
+                <div class="mb-3">
+                    <label style="color:white;">Name</label>
+                    <input type="text" name="name" value="{{stud.name}}" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label style="color:white;">Roll</label>
+                    <input type="text" name="roll" value="{{stud.roll}}" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label style="color:white;">City</label>
+                    <input type="text" name="city" value="{{stud.city}}" class="form-control">
+                </div>
+                <button type="submit" class="btn btn-success">UPDATE</button>
+                <a href="{% url 'home' %}" class="btn btn-danger">CANCEL</a>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock main_content %}
