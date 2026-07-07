@@ -1,4 +1,4 @@
-# CURD_Djangoproject
+# CRUD_Djangoproject
 
 A simple CRUD (Create, Read, Update, Delete) web application built using **Python Django** to manage student records. This project demonstrates core Django concepts including class-based views, the Django ORM, template inheritance, and form handling.
 
